@@ -1,0 +1,25 @@
+# Secrets
+id_*
+!id_*.pub
+*.pem
+*.key
+*token*
+.env
+
+# Model data and output
+*.nsx
+*.nc
+*.bin
+*.dat
+run/
+input/
+output/
+
+# Notebook / Python clutter
+.ipynb_checkpoints/
+__pycache__/
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/

@@ -1,0 +1,10 @@
+# Add at the top of ~/.ssh/config (Linux/macOS) or %USERPROFILE%\.ssh\config (Windows).
+# Replace VM_PUBLIC_IP and, if the trainer gave a different login, ubuntu.
+Host sar-vm
+    HostName VM_PUBLIC_IP
+    User ubuntu
+    Port 22
+    IdentityFile ~/.ssh/id_ed25519
+    IdentitiesOnly yes
+    ServerAliveInterval 60
+    ServerAliveCountMax 3
