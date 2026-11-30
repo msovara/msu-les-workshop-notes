@@ -52,9 +52,10 @@ If the default folder exists, the launcher adds a timestamp; to choose a name, a
 | Setup | Child cost per step | Child wall time (4 model hours) |
 |---|---|---|
 | Two nested runs sharing the GPU | 0.060–0.069 s | 7.5–8.8 h |
-| One nested run alone | 0.030 s | about 3.5 h |
+| One nested run alone | 0.030 s at first, faster later | about 2 h in practice (1 h 57 min, first 15 min shared) |
 
-The first ETA printed just after the child starts is meaningless (it showed 36 h); wait a few minutes.
+The child's ETA overestimates: it showed 36 h just after the child started, about 3.5 h once settled,
+and the run actually finished in under 2 h.
 The parent's ETA is also misleading because it waits for the child. Use the child's ETA.
 
 Running both runs at once does not save time over running them back to back, so if you want results soon,

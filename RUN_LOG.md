@@ -6,12 +6,12 @@ the VM's clock and logs show MSK (UTC+3).
 | Date | Case | Run directory (`run/gauteng/...`) | Started | Outcome | Notes |
 |---|---|---|---|---|---|
 | 2026-11-30 | First-run test (`standalone-trees-off`, 120 s) | `immers-smoke-20261130-132138-14599` | 12:21 | Finished in about 30 s | Snapshot at +60 s; plotted wind in the notebook |
-| 2026-11-30 | `local-trees-on` | `gauteng-local-trees-on-gpu` | 12:54 | Running | Shared the GPU with trees-off for 15 min (child ETA 7.5 h), then alone (ETA about 3.5 h, 0.030 s/step) |
+| 2026-11-30 | `local-trees-on` | `gauteng-local-trees-on-gpu` | 12:54 | Finished 14:52, `status: OK`, 36000 s parent and child, MPI exit 0 | Total 1 h 57 min (parent 1:55:15, child 1:57:20). Shared the GPU with trees-off for the first 15 min, then alone. The 3.5 h ETA overestimated |
 | 2026-11-30 | `local-trees-off` | `gauteng-local-trees-off-gpu` | 12:54 | Stopped at about 06:15 UTC model time | Stopped on purpose so trees-on finishes sooner. Partial output only; rerun later with a new name |
 
 ## To do
 
-- [ ] Check trees-on finished: `FINISHED (MPI exit 0)`, `status: OK`, 36000 s parent and child
+- [x] Check trees-on finished: `FINISHED (MPI exit 0)`, `status: OK`, 36000 s parent and child
 - [ ] Analyse trees-on alone (`COMPARE = False`)
 - [ ] Get a trees-off run: rerun `bash ~/workshop/script/launch_workshop.sh gauteng local-trees-off trees-off-rerun`,
       or ask the trainer whether `gauteng-local-trees-off-gpu-20261125-reference` matches the current config
