@@ -22,6 +22,7 @@ The workshop code, configurations, inputs and slides are **not** copied here. Th
 | [`docs/cases.md`](docs/cases.md) | Summary of the five workshop cases from the case guide |
 | [`docs/troubleshooting.md`](docs/troubleshooting.md) | Problems hit so far and their fixes |
 | [`RUN_LOG.md`](RUN_LOG.md) | Every run launched: case, directory, timings, outcome |
+| [`analysis/`](analysis/) | Notebooks with outputs, extracted figures and written notes per run |
 | [`scripts/`](scripts/) | Status, ETA and stop helpers to run on the VM |
 | [`ssh/config.example`](ssh/config.example) | SSH config entry with placeholders |
 

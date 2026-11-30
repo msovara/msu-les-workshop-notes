@@ -12,7 +12,8 @@ the VM's clock and logs show MSK (UTC+3).
 ## To do
 
 - [x] Check trees-on finished: `FINISHED (MPI exit 0)`, `status: OK`, 36000 s parent and child
-- [ ] Analyse trees-on alone (`COMPARE = False`)
+- [x] Analyse trees-on alone (`COMPARE = False`): see [`analysis/gauteng-local-trees-on/`](analysis/gauteng-local-trees-on/README.md)
+- [x] First comparison against the organizer reference (UTCI, preliminary; reference may not match current configs)
 - [ ] Get a trees-off run: rerun `bash ~/workshop/script/launch_workshop.sh gauteng local-trees-off trees-off-rerun`,
       or ask the trainer whether `gauteng-local-trees-off-gpu-20261125-reference` matches the current config
 - [ ] Compare trees on minus trees off, hours 3–4, wind and temperature
